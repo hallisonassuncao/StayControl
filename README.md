@@ -215,5 +215,5 @@ Desenvolvedor Full Stack | Python | Django | JavaScript
   <br>
   Hospitality, managed beautifully.
   <br><br>
-  Desenvolvido por Hallison Assunção Costa.
+  Desenvolvido por Hallison Assunção.
 </p>
