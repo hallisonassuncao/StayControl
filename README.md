@@ -187,31 +187,31 @@ As capturas abaixo apresentam telas reais da interface do STAYCONTROL. Os regist
 
 ### 🔐 Tela de acesso
 
-Interface de autenticação com identidade visual em azul-marinho e dourado, campos de usuário e senha e acesso ao cadastro de novas contas. O painel institucional destaca a proposta de gestão inteligente e hospitalidade.
+==> Interface de autenticação com identidade visual em azul-marinho e dourado, campos de usuário e senha e acesso ao cadastro de novas contas. O painel institucional destaca a proposta de gestão inteligente e hospitalidade.
 
 ![Tela de login do STAYCONTROL com painel institucional e formulário de acesso](docs/images/login.png)
 
 ### 📊 Dashboard
 
-Painel inicial com visão resumida da operação: total de quartos, unidades disponíveis, hóspedes cadastrados, receita recebida, taxa de ocupação e movimentações previstas. Os números da captura são ilustrativos do estado do sistema naquele momento.
+==> Painel inicial com visão resumida da operação: total de quartos, unidades disponíveis, hóspedes cadastrados, receita recebida, taxa de ocupação e movimentações previstas. Os números da captura são ilustrativos do estado do sistema naquele momento.
 
 ![Dashboard do STAYCONTROL com indicadores operacionais e ocupação](docs/images/dashboard.png)
 
 ### 📅 Reservas
 
-Listagem de reservas com campo de busca, identificação do hóspede, quarto vinculado, período de hospedagem e ações para editar ou excluir registros. A captura apresenta uma reserva de Leticia Camila no quarto 101.
+==> Listagem de reservas com campo de busca, identificação do hóspede, quarto vinculado, período de hospedagem e ações para editar ou excluir registros. A captura apresenta uma reserva de Leticia Camila no quarto 101.
 
 ![Tela de reservas do STAYCONTROL com listagem e ações de gerenciamento](docs/images/reservas.png)
 
 ### 🛏️ Mapa de quartos
 
-Visualização das acomodações em cartões, com número, categoria, andar, capacidade e situação do quarto. A imagem mostra o quarto 101, categoria Standard, marcado como disponível.
+==> Visualização das acomodações em cartões, com número, categoria, andar, capacidade e situação do quarto. A imagem mostra o quarto 101, categoria Standard, marcado como disponível.
 
 ![Mapa de quartos do STAYCONTROL mostrando o quarto 101 disponível](docs/images/mapa-quartos.png)
 
 ### 💳 Pagamentos
 
-Tela de consulta e gerenciamento dos pagamentos, com busca, detalhes do registro, situação do pagamento e ações de edição ou exclusão. A captura mostra um registro associado a Leticia Camila, no valor de R$ 1.080,00, marcado como pago.
+==> Tela de consulta e gerenciamento dos pagamentos, com busca, detalhes do registro, situação do pagamento e ações de edição ou exclusão. A captura mostra um registro associado a Leticia Camila, no valor de R$ 1.080,00, marcado como pago.
 
 ![Tela de pagamentos do STAYCONTROL com registro e status pago](docs/images/pagamentos.png)
 
