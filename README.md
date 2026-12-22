@@ -277,6 +277,21 @@ Adicione capturas de tela reais para apresentar as principais funcionalidades da
   Desenvolvido por Hallison Assunção.
 </p>
 
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:087F98,50:1646A8,100:101A3B&height=120&section=footer" width="100%" alt="Rodapé azul STAYCONTROL">
+  <strong>🏨 STAYCONTROL</strong>
+  <br>
+  <em>Hospitality, managed beautifully.</em>
+  <br><br>
+  Copyright © 2026 Hallison Assunção.
+  <br>
+  Desenvolvido por Hallison Assunção.
+</p>
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=wave&color=0:087F98,50:1646A8,100:101A3B&height=65&section=footer"
+    width="100%"
+    alt="Rodapé azul STAYCONTROL"
+  />
 </p>
