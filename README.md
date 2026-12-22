@@ -239,32 +239,22 @@ Adicione capturas de tela reais para apresentar as principais funcionalidades da
 
 ---
 
-## 👨‍💻 Desenvolvedor
-
-<br>
-
-<h2 align="center">Hallison Assunção</h2>
-
-<p align="center"><strong>Desenvolvimento Full Stack | Tecnologia da Informação</strong></p>
-
 <p align="center">
-  <a href="https://github.com/hallisonassuncao">
-    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
-  </a>
+  <strong>STAYCONTROL</strong><br>
+  Tecnologia, organização e inteligência a serviço da gestão hoteleira.
 </p>
 
-<br>
+## 👨‍💻 Desenvolvedor
+
+**Hallison Assunção**
+
+Desenvolvedor Full Stack | Python | Django | JavaScript | Desenvolvimento Web
+
+**GitHub:** [@hallisonassuncao](https://github.com/hallisonassuncao)
 
 ---
 
-<h2 align="center">🏨 StayControl</h2>
-
-<p align="center"><strong>Sua gestão hoteleira sob controle.</strong></p>
-
-<p align="center">Copyright © 2026 Hallison Assunção</p>
-
-<br>
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:087F98,45:1646A8,100:101A3B&amp;height=120&amp;section=footer" width="100%" alt="Rodapé azul ondulado STAYCONTROL">
+  Desenvolvido por <strong>Hallison Assunção</strong> 🚀<br>
+  <strong>STAYCONTROL</strong> — Tecnologia, organização e inteligência a serviço da gestão hoteleira.
 </p>
