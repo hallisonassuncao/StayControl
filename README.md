@@ -239,11 +239,6 @@ Adicione capturas de tela reais para apresentar as principais funcionalidades da
 
 ---
 
-<p align="center">
-  <strong>STAYCONTROL</strong><br>
-  Tecnologia, organização e inteligência a serviço da gestão hoteleira.
-</p>
-
 ## 👨‍💻 Desenvolvedor
 
 **Hallison Assunção**
