@@ -230,4 +230,4 @@ Adicione capturas de tela reais para apresentar as principais funcionalidades da
 <h3 align="center">🏨 STAYCONTROL</h3>
 <p align="center"><strong>Sua gestão hoteleira sob controle.</strong></p>
 <p align="center"><small>Copyright © 2026 Hallison Assunção</small></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:087F98,45:1646A8,100:101A3B&amp;height=65&amp;section=footer" width="100%" alt="Rodapé azul ondulado STAYCONTROL"></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:087F98,45:1646A8,100:101A3B&amp;height=115&amp;section=footer" width="100%" alt="Rodapé azul ondulado STAYCONTROL"></p>
