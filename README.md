@@ -1,5 +1,5 @@
 <h1 align="center">🏨 STAYCONTROL</h1>
-<h3 align="center">Plataforma Inteligente de Gestão Hoteleira</h3>
+<h3 align="center">Sistema Interno de Gestão Hoteleira</h3>
 <p align="center"><strong>Hospitality Management System</strong></p>
 <p align="center">Gestão de reservas, hóspedes, acomodações, serviços e operações hoteleiras em uma única plataforma.</p>
 <p align="center">
@@ -15,7 +15,11 @@
 
 ## 📌 Sobre o projeto
 
-O **STAYCONTROL** é uma aplicação web Full Stack desenvolvida com Python e Django para centralizar e simplificar a administração de estabelecimentos hoteleiros. Reúne funcionalidades de reservas, hóspedes, quartos, categorias, serviços e pagamentos em uma interface administrativa responsiva.
+O **STAYCONTROL** é uma aplicação web Full Stack desenvolvida com Python e Django para **uso interno de estabelecimentos hoteleiros**, voltada às atividades administrativas e operacionais de funcionários e gestores.
+
+A plataforma centraliza o gerenciamento de reservas, hóspedes, acomodações, categorias, serviços e pagamentos em uma interface organizada e responsiva. Seu objetivo é facilitar o acompanhamento da operação diária e a consulta das informações do hotel.
+
+> **Público-alvo:** equipe interna e gestores do hotel. O STAYCONTROL não é apresentado como um portal público de reservas para hóspedes. O acesso exclusivo a funcionários depende da configuração de autenticação, autorização e cadastro de usuários no sistema.
 
 ## ✨ Funcionalidades
 
