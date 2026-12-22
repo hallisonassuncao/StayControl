@@ -167,27 +167,27 @@ python manage.py runserver
 Capturas reais da interface do STAYCONTROL. Os registros e indicadores refletem o ambiente demonstrado nas imagens.
 
 ### 🔐 Tela de acesso
-Interface de autenticação com identidade visual azul-marinho e dourado, campos de usuário e senha e painel institucional.
+==> Interface de autenticação com identidade visual azul-marinho e dourado, campos de usuário e senha e painel institucional.
 
 ![Tela de login do STAYCONTROL](docs/images/login.png)
 
 ### 📊 Dashboard
-Visão resumida da operação: quartos, hóspedes, receita, ocupação e movimentações previstas.
+==> Visão resumida da operação: quartos, hóspedes, receita, ocupação e movimentações previstas.
 
 ![Dashboard do STAYCONTROL](docs/images/dashboard.png)
 
 ### 📅 Reservas
-Listagem com busca, hóspede, quarto, período de hospedagem e ações de gerenciamento. A captura apresenta Leticia Camila no quarto 101.
+==> Listagem com busca, hóspede, quarto, período de hospedagem e ações de gerenciamento. A captura apresenta Leticia Camila no quarto 101.
 
 ![Reservas do STAYCONTROL](docs/images/reservas.png)
 
 ### 🛏️ Mapa de quartos
-Cartões com número, categoria, andar, capacidade e situação. A imagem mostra o quarto 101, Standard, disponível.
+==> Cartões com número, categoria, andar, capacidade e situação. A imagem mostra o quarto 101, Standard, disponível.
 
 ![Mapa de quartos do STAYCONTROL](docs/images/mapa-quartos.png)
 
 ### 💳 Pagamentos
-Consulta e gerenciamento de pagamentos com busca, detalhes e ações. A captura mostra um registro de R$ 1.080,00 associado a Leticia Camila, marcado como pago.
+==> Consulta e gerenciamento de pagamentos com busca, detalhes e ações. A captura mostra um registro de R$ 1.080,00 associado a Leticia Camila, marcado como pago.
 
 ![Pagamentos do STAYCONTROL](docs/images/pagamentos.png)
 
