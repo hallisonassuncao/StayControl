@@ -210,7 +210,6 @@ Desenvolvedor Full Stack | Python | Django | JavaScript
 
 ## 📄 Licença
 
-Este projeto foi desenvolvido para fins acadêmicos e de portfólio profissional.
 
 ---
 
