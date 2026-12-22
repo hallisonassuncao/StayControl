@@ -1,0 +1,439 @@
+
+{% load static %}
+<!doctype html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>{% block title %}STAYCONTROL{% endblock %}</title>
+
+    <link rel="stylesheet" href="{% static 'css/app.css' %}">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* MENU DO USUÁRIO */
+        .user-dropdown {
+            position: relative;
+        }
+
+        .user-trigger {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 5px 8px;
+            border: 0;
+            background: transparent;
+            cursor: pointer;
+            border-radius: 12px;
+            color: inherit;
+            font: inherit;
+            transition: background .2s;
+        }
+
+        .user-trigger:hover {
+            background: rgba(214, 173, 96, .10);
+        }
+
+        .user-avatar {
+            width: 48px;
+            height: 48px;
+            min-width: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #f4ecd9;
+            color: #a8873e;
+            font-size: 19px;
+            font-weight: 700;
+        }
+
+        .user-meta {
+            display: flex;
+            flex-direction: column;
+            text-align: left;
+            gap: 3px;
+        }
+
+        .user-meta b {
+            font-size: 14px;
+        }
+
+        .user-meta small {
+            color: #9299a3;
+            font-size: 12px;
+        }
+
+        .user-chevron {
+            width: 16px;
+            color: #9299a3;
+            transition: transform .2s;
+        }
+
+        .user-dropdown.active .user-chevron {
+            transform: rotate(180deg);
+        }
+
+        .user-menu {
+            display: none;
+            position: absolute;
+            top: calc(100% + 14px);
+            right: 0;
+            width: 245px;
+            padding: 10px;
+            background: #fff;
+            border: 1px solid #e9edf2;
+            border-radius: 14px;
+            box-shadow: 0 12px 35px rgba(16, 28, 44, .15);
+            z-index: 1000;
+        }
+
+        .user-dropdown.active .user-menu {
+            display: block;
+            animation: userMenuOpen .18s ease;
+        }
+
+        .user-menu-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px;
+        }
+
+        .user-menu-header div {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .user-menu-header b {
+            font-size: 13px;
+            color: #263445;
+        }
+
+        .user-menu-header small {
+            color: #9299a3;
+            font-size: 12px;
+        }
+
+        .user-menu-divider {
+            height: 1px;
+            background: #edf0f3;
+            margin: 7px 0;
+        }
+
+        .user-menu-item {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            width: 100%;
+            padding: 11px;
+            border: 0;
+            border-radius: 9px;
+            background: transparent;
+            color: #475467;
+            text-decoration: none;
+            font-size: 13px;
+            text-align: left;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        .user-menu-item:hover {
+            background: #f5f7fa;
+            color: #b08b45;
+        }
+
+        .user-menu-item i {
+            width: 17px;
+            height: 17px;
+        }
+
+        .user-menu form {
+            margin: 0;
+        }
+
+        .user-menu .logout-option {
+            color: #dc5353;
+        }
+
+        .user-menu .logout-option:hover {
+            background: #fff1f1;
+        }
+
+        @keyframes userMenuOpen {
+            from {
+                opacity: 0;
+                transform: translateY(-6px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .user-meta,
+            .user-chevron {
+                display: none;
+            }
+
+            .user-menu {
+                right: 0;
+                width: 230px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <a class="brand" href="{% url 'dashboard' %}">
+            <span class="brand-icon">
+                <i data-lucide="building-2"></i>
+            </span>
+
+            <span>
+                STAY<span>CONTROL</span>
+                <small>HOSPITALITY MANAGEMENT</small>
+            </span>
+        </a>
+
+        <div class="nav-caption">WORKSPACE</div>
+
+        <nav>
+
+            <a href="{% url 'dashboard' %}" class="nav-item">
+                <i data-lucide="layout-dashboard"></i>
+                Dashboard
+            </a>
+
+            <a href="{% url 'listing' 'reservas' %}" class="nav-item">
+                <i data-lucide="calendar-days"></i>
+                Reservas
+            </a>
+
+            <a href="{% url 'room_board' %}" class="nav-item">
+                <i data-lucide="bed-double"></i>
+                Mapa de quartos
+            </a>
+
+            <a href="{% url 'listing' 'quartos' %}" class="nav-item">
+                <i data-lucide="door-open"></i>
+                Quartos
+            </a>
+
+            <a href="{% url 'listing' 'hospedes' %}" class="nav-item">
+                <i data-lucide="users"></i>
+                Hóspedes
+            </a>
+
+            <div class="nav-caption extra">GESTÃO</div>
+
+            <a href="{% url 'listing' 'categorias' %}" class="nav-item">
+                <i data-lucide="layers"></i>
+                Categorias
+            </a>
+
+            <a href="{% url 'listing' 'servicos' %}" class="nav-item">
+                <i data-lucide="concierge-bell"></i>
+                Serviços
+            </a>
+
+            <a href="{% url 'listing' 'pagamentos' %}" class="nav-item">
+                <i data-lucide="wallet"></i>
+                Pagamentos
+            </a>
+
+            <a href="/admin/" class="nav-item">
+                <i data-lucide="settings"></i>
+                Administração
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <div class="support">
+                <i data-lucide="sparkles"></i>
+                <b>STAYCONTROL Pro</b>
+                <small>
+                    Gestão inteligente para uma hospitalidade extraordinária.
+                </small>
+            </div>
+
+            <form method="post" action="{% url 'logout' %}">
+                {% csrf_token %}
+                <button type="submit" class="logout">
+                    <i data-lucide="log-out"></i>
+                    Encerrar sessão
+                </button>
+            </form>
+
+        </div>
+
+    </aside>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="main">
+
+        <header class="topbar">
+
+            <button
+                class="menu-toggle"
+                type="button"
+                onclick="document.getElementById('sidebar').classList.toggle('open')"
+            >
+                <i data-lucide="menu"></i>
+            </button>
+
+            <div class="crumb">
+                STAYCONTROL
+                <span>/</span>
+                {% block crumb %}Dashboard{% endblock %}
+            </div>
+
+            <!-- ÁREA DO USUÁRIO -->
+            <div class="top-right">
+
+                <span class="live">
+                    <i></i>
+                    Operação ativa
+                </span>
+
+                <div class="user-dropdown" id="userDropdown">
+
+                    <button
+                        type="button"
+                        class="user-trigger"
+                        id="userTrigger"
+                        aria-expanded="false"
+                        aria-controls="userMenu"
+                        aria-label="Abrir menu do usuário"
+                    >
+
+                        <span class="user-avatar">
+                            {{ request.user.username|first|upper }}
+                        </span>
+
+                        <span class="user-meta">
+                            <b>{{ request.user.username }}</b>
+                            <small>Administrador</small>
+                        </span>
+
+                        <i
+                            data-lucide="chevron-down"
+                            class="user-chevron"
+                        ></i>
+
+                    </button>
+
+                    <!-- MENU SUSPENSO -->
+                    <div class="user-menu" id="userMenu">
+
+                        <div class="user-menu-header">
+
+                            <span class="user-avatar">
+                                {{ request.user.username|first|upper }}
+                            </span>
+
+                            <div>
+                                <b>{{ request.user.username }}</b>
+                                <small>Administrador</small>
+                            </div>
+
+                        </div>
+
+                        <div class="user-menu-divider"></div>
+
+                        <a href="/admin/" class="user-menu-item">
+                            <i data-lucide="settings"></i>
+                            Administração
+                        </a>
+
+                        <div class="user-menu-divider"></div>
+
+                        <form method="post" action="{% url 'logout' %}">
+                            {% csrf_token %}
+
+                            <button
+                                type="submit"
+                                class="user-menu-item logout-option"
+                            >
+                                <i data-lucide="log-out"></i>
+                                Sair da plataforma
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <div class="content">
+
+            {% if messages %}
+                {% for message in messages %}
+                    <div class="notice">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+
+            {% block content %}{% endblock %}
+
+        </div>
+
+        <footer>
+            © 2026 STAYCONTROL
+            <span>Hospitality, managed beautifully.</span>
+        </footer>
+
+    </main>
+
+</div>
+
+<script>
+    // Inicialização dos ícones
+    lucide.createIcons();
+
+    // Menu do usuário
+    const userDropdown = document.getElementById("userDropdown");
+    const userTrigger = document.getElementById("userTrigger");
+
+    userTrigger.addEventListener("click", function (event) {
+        event.stopPropagation();
+
+        const isOpen = userDropdown.classList.toggle("active");
+
+        userTrigger.setAttribute("aria-expanded", isOpen);
+    });
+
+    // Fechar clicando fora do menu
+    document.addEventListener("click", function (event) {
+        if (!userDropdown.contains(event.target)) {
+            userDropdown.classList.remove("active");
+            userTrigger.setAttribute("aria-expanded", "false");
+        }
+    });
+
+    // Fechar pressionando ESC
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+            userDropdown.classList.remove("active");
+            userTrigger.setAttribute("aria-expanded", "false");
+        }
+    });
+</script>
+
+</body>
+</html>
