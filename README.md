@@ -239,13 +239,24 @@ Adicione capturas de tela reais para apresentar as principais funcionalidades da
 
 ---
 
-## 🤖 Desenvolvedor
+<h2 align="center">🤖 Desenvolvedor</h2>
 
-**Hallison Assunção** | Desenvolvimento Full Stack · Tecnologia da Informação
+<p align="center">
+  <strong>Hallison Assunção</strong><br>
+  Desenvolvimento Full Stack | Tecnologia da Informação
+</p>
 
-[GitHub: @hallisonassuncao](https://github.com/hallisonassuncao)
+<p align="center">
+  <a href="https://github.com/hallisonassuncao">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub de Hallison Assunção">
+  </a>
+</p>
 
----
+<br>
 
-<p align="center"><em>Sua gestão hoteleira sob controle.</em></p>
-<p align="center">© 2026 Hallison Assunção.</p>
+<p align="center"><strong>Sua gestão hoteleira sob controle.</strong></p>
+<p align="center"><small>© 2026 Hallison Assunção.</small></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:087F98,45:1646A8,100:101A3B&amp;height=75&amp;section=footer" width="100%" alt="Faixa azul em degradê do STAYCONTROL">
+</p>
