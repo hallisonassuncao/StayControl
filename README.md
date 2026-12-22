@@ -211,7 +211,7 @@ As capturas abaixo apresentam telas reais da interface do STAYCONTROL. Os regist
 
 ### 💳 Pagamentos
 
-==> Tela de consulta e gerenciamento dos pagamentos, com busca, detalhes do registro, situação do pagamento e ações de edição ou exclusão. A captura mostra um registro associado a Leticia Camila, no valor de R$ 1.080,00, marcado como pago.
+==> Tela de consulta e gerenciamento dos pagamentos, com busca, detalhes do registro, situação do pagamento e ações de edição ou exclusão.
 
 ![Tela de pagamentos do STAYCONTROL com registro e status pago](docs/images/pagamentos.png)
 
