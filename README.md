@@ -1,23 +1,22 @@
 # 🏨 STAYCONTROL
-
 ### Plataforma Inteligente de Gestão Hoteleira
 
-\<p align="center">
-&#x20; \<strong>Hospitality Management System\</strong>
-\</p>
+<p align="center">
+  <strong>Hospitality Management System</strong>
+</p>
 
-\<p align="center">
-&#x20; Gestão inteligente de reservas, hóspedes, acomodações, serviços e operações hoteleiras em uma única plataforma.
-\</p>
+<p align="center">
+  Gestão inteligente de reservas, hóspedes, acomodações, serviços e operações hoteleiras em uma única plataforma.
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">
-&#x20; \<img src="[https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)" alt="Django">
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5">
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3">
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript">
-&#x20; \<img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" alt="SQLite">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+</p>
 
 ---
 
@@ -32,44 +31,37 @@ Desenvolvido com Python e Django, o sistema busca proporcionar maior organizaç�
 ## ✨ Funcionalidades
 
 ### 📊 Dashboard
-
 - Painel centralizado de acompanhamento operacional.
 - Visualização das principais informações do sistema.
 - Organização dos dados para facilitar a gestão diária.
 
 ### 📅 Gestão de reservas
-
 - Cadastro e gerenciamento de reservas.
 - Organização das informações de hospedagem.
 - Acompanhamento das operações de reservas.
 
 ### 🛏️ Gestão de quartos
-
 - Cadastro e administração de acomodações.
 - Organização dos quartos por categorias.
 - Mapa visual de quartos para acompanhamento operacional.
 
 ### 👥 Gestão de hóspedes
-
 - Cadastro e gerenciamento de hóspedes.
 - Centralização das informações cadastrais.
 - Consulta e organização dos registros.
 
 ### 🧩 Gestão administrativa
-
 - Gerenciamento de categorias.
 - Cadastro e organização de serviços.
 - Controle e acompanhamento de pagamentos.
 
 ### 🔐 Segurança e autenticação
-
 - Autenticação de usuários.
 - Controle de acesso às áreas administrativas.
 - Encerramento seguro da sessão.
 - Proteção de formulários com CSRF.
 
 ### 🎨 Interface e experiência do usuário
-
 - Layout administrativo moderno.
 - Menu lateral de navegação.
 - Menu suspenso de usuário.
@@ -79,15 +71,15 @@ Desenvolvido com Python e Django, o sistema busca proporcionar maior organizaç�
 
 ## 🖥️ Tecnologias utilizadas
 
-| Tecnologia | Aplicação                    |
-| ---------- | ---------------------------- |
-| Python     | Linguagem principal          |
-| Django     | Framework backend            |
-| HTML5      | Estrutura das páginas        |
-| CSS3       | Estilização e responsividade |
-| JavaScript | Interatividade da interface  |
-| Lucide     | Biblioteca de ícones         |
-| SQLite     | Banco de dados               |
+| Tecnologia | Aplicação |
+|---|---|
+| Python | Linguagem principal |
+| Django | Framework backend |
+| HTML5 | Estrutura das páginas |
+| CSS3 | Estilização e responsividade |
+| JavaScript | Interatividade da interface |
+| Lucide | Biblioteca de ícones |
+| SQLite | Banco de dados |
 
 ## 🏗️ Arquitetura
 
@@ -183,23 +175,23 @@ python manage.py runserver
 
 ### 🌐 Acesso à aplicação
 
-| Ambiente      | Endereço                                                     |
-| ------------- | ------------------------------------------------------------ |
-| Sistema       | [http://127.0.0.1:8000/](http://127.0.0.1:8000/)             |
-| Administração | [http://127.0.0.1:8000/admin/](http://127.0.0.1:8000/admin/) |
+| Ambiente | Endereço |
+|---|---|
+| Sistema | http://127.0.0.1:8000/ |
+| Administração | http://127.0.0.1:8000/admin/ |
 
 ## 📸 Demonstração do sistema
 
-As capturas de tela abaixo poderão apresentar as principais funcionalidades e a experiência visual da plataforma.
+Adicione capturas de tela reais para apresentar as principais funcionalidades e a experiência visual da plataforma.
 
-| Tela                  | Descrição                         |
-| --------------------- | --------------------------------- |
-| Dashboard             | Visão geral da operação hoteleira |
-| Reservas              | Gerenciamento de hospedagens      |
-| Mapa de quartos       | Visualização das acomodações      |
-| Hóspedes              | Cadastro e consulta de hóspedes   |
+| Tela | Descrição |
+|---|---|
+| Dashboard | Visão geral da operação hoteleira |
+| Reservas | Gerenciamento de hospedagens |
+| Mapa de quartos | Visualização das acomodações |
+| Hóspedes | Cadastro e consulta de hóspedes |
 | Gestão administrativa | Categorias, serviços e pagamentos |
-| Menu do usuário       | Perfil e encerramento de sessão   |
+| Menu do usuário | Perfil e encerramento de sessão |
 
 ## 🎯 Objetivos do projeto
 
@@ -231,4 +223,10 @@ Desenvolvedor Full Stack | Python | Django | JavaScript
 
 ---
 
-\<p align="center">   \<strong>STAYCONTROL\</strong>   \<br>   \<em>Hospitality, managed beautifully.\</em>   \<br>\<br>   Desenvolvido por Hallison Assunção. \</p>
+<p align="center">
+  <strong>STAYCONTROL</strong>
+  <br>
+  <em>Hospitality, managed beautifully.</em>
+  <br><br>
+  Desenvolvido por Hallison Assunção.
+</p>
