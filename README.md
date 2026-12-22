@@ -257,7 +257,7 @@ Adicione capturas de tela reais para apresentar as principais funcionalidades da
 
 ---
 
-<h2 align="center">🏨 STAYCONTROL</h2>
+<h2 align="center">🏨 StayControl</h2>
 
 <p align="center"><strong>Sua gestão hoteleira sob controle.</strong></p>
 
