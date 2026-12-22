@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  Gestão inteligente de reservas, hóspedes, acomodações, serviços e operações hoteleiras em uma única plataforma.
+  Uma plataforma web desenvolvida para centralizar e simplificar a gestão hoteleira, reunindo reservas, hóspedes, acomodações, serviços e operações administrativas em um único ambiente.
 </p>
 
 <p align="center">
@@ -22,11 +22,11 @@
 
 ## 📌 Sobre o projeto
 
-O **STAYCONTROL** é uma aplicação web Full Stack desenvolvida para centralizar, organizar e simplificar a administração de estabelecimentos hoteleiros.
+O **STAYCONTROL** é um sistema de gerenciamento hoteleiro desenvolvido com Python e Django, com o objetivo de modernizar e facilitar as atividades administrativas e operacionais de estabelecimentos hoteleiros.
 
-A plataforma reúne funcionalidades administrativas e operacionais em um ambiente moderno, intuitivo e responsivo, permitindo o gerenciamento de reservas, hóspedes, acomodações, categorias, serviços e pagamentos.
+A aplicação centraliza informações e funcionalidades essenciais para a administração de hotéis, proporcionando maior organização, praticidade e controle dos processos.
 
-Desenvolvido com Python e Django, o sistema busca proporcionar maior organização dos processos, centralização das informações e eficiência na gestão hoteleira.
+Com uma interface moderna, intuitiva e responsiva, o sistema permite gerenciar diferentes áreas da operação hoteleira em um único ambiente.
 
 ## ✨ Funcionalidades
 
@@ -59,7 +59,7 @@ Desenvolvido com Python e Django, o sistema busca proporcionar maior organizaç�
 - Autenticação de usuários.
 - Controle de acesso às áreas administrativas.
 - Encerramento seguro da sessão.
-- Proteção de formulários com CSRF.
+- Proteção de formulários utilizando CSRF.
 
 ### 🎨 Interface e experiência do usuário
 - Layout administrativo moderno.
@@ -69,23 +69,37 @@ Desenvolvido com Python e Django, o sistema busca proporcionar maior organizaç�
 - Ícones utilizando Lucide.
 - Interface desenvolvida com foco em usabilidade e organização visual.
 
+---
+
 ## 🖥️ Tecnologias utilizadas
 
 | Tecnologia | Aplicação |
 |---|---|
-| Python | Linguagem principal |
-| Django | Framework backend |
+| Python | Linguagem principal do projeto |
+| Django | Framework backend e gerenciamento da aplicação |
 | HTML5 | Estrutura das páginas |
 | CSS3 | Estilização e responsividade |
 | JavaScript | Interatividade da interface |
 | Lucide | Biblioteca de ícones |
-| SQLite | Banco de dados |
+| SQLite | Banco de dados relacional |
+
+---
 
 ## 🏗️ Arquitetura
 
-O STAYCONTROL utiliza a arquitetura MVT (Model-View-Template) do Django, organizando a aplicação em camadas responsáveis pelo gerenciamento dos dados, processamento das requisições e apresentação das interfaces.
+O STAYCONTROL utiliza o padrão arquitetural **MVT (Model-View-Template)** do Django.
 
-Essa organização facilita a manutenção, evolução e escalabilidade do projeto.
+A aplicação está organizada em componentes responsáveis por diferentes funções:
+
+- **Models:** definição e gerenciamento dos dados.
+- **Views:** processamento das requisições e regras de negócio.
+- **Templates:** apresentação das interfaces ao usuário.
+- **Static:** arquivos de estilização, scripts e recursos visuais.
+- **Migrations:** controle da evolução da estrutura do banco de dados.
+
+Essa organização contribui para a manutenção, legibilidade e evolução do sistema.
+
+---
 
 ## 📂 Estrutura do projeto
 
@@ -114,7 +128,9 @@ STAYCONTROL/
 └── README.md
 ```
 
-> Estrutura ilustrativa. Ajuste os diretórios e arquivos conforme a organização real do repositório.
+> Estrutura ilustrativa. Os diretórios e arquivos devem corresponder à organização efetiva do repositório.
+
+---
 
 ## ⚙️ Instalação e execução
 
@@ -173,25 +189,37 @@ python manage.py createsuperuser
 python manage.py runserver
 ```
 
-### 🌐 Acesso à aplicação
+---
+
+## 🌐 Acesso à aplicação
+
+Após iniciar o servidor, acesse:
 
 | Ambiente | Endereço |
 |---|---|
-| Sistema | http://127.0.0.1:8000/ |
-| Administração | http://127.0.0.1:8000/admin/ |
+| Sistema STAYCONTROL | http://127.0.0.1:8000/ |
+| Administração Django | http://127.0.0.1:8000/admin/ |
+
+---
 
 ## 📸 Demonstração do sistema
 
-Adicione capturas de tela reais para apresentar as principais funcionalidades e a experiência visual da plataforma.
+O STAYCONTROL possui uma interface administrativa desenvolvida para facilitar a navegação e o gerenciamento das operações hoteleiras.
+
+Sugestões de capturas de tela para apresentar o projeto:
 
 | Tela | Descrição |
 |---|---|
 | Dashboard | Visão geral da operação hoteleira |
-| Reservas | Gerenciamento de hospedagens |
+| Reservas | Gerenciamento das hospedagens |
 | Mapa de quartos | Visualização das acomodações |
 | Hóspedes | Cadastro e consulta de hóspedes |
 | Gestão administrativa | Categorias, serviços e pagamentos |
 | Menu do usuário | Perfil e encerramento de sessão |
+
+> Adicione imagens reais das telas para enriquecer a apresentação do repositório.
+
+---
 
 ## 🎯 Objetivos do projeto
 
@@ -203,7 +231,11 @@ Adicione capturas de tela reais para apresentar as principais funcionalidades e 
 - Integrar frontend e backend em uma solução organizada.
 - Aplicar boas práticas de desenvolvimento de software.
 
+---
+
 ## 🚀 Possíveis evoluções
+
+O STAYCONTROL possui possibilidades de expansão para incorporar novas funcionalidades:
 
 - Relatórios gerenciais e indicadores de desempenho.
 - Integração com gateways de pagamento.
@@ -213,20 +245,32 @@ Adicione capturas de tela reais para apresentar as principais funcionalidades e 
 - Relatórios de ocupação e disponibilidade.
 - API REST para integração com outros sistemas.
 
-## 👨‍💻 Autor
+---
 
-**Hallison Assunção**
+## 👨‍💻 Desenvolvedor
 
-Desenvolvedor Full Stack | Python | Django | JavaScript
+<p align="center">
+  <strong>Hallison Assunção</strong>
+</p>
 
-- GitHub: [@hallisonassuncao](https://github.com/hallisonassuncao)
+<p align="center">
+  Desenvolvimento Full Stack | Tecnologia da Informação
+</p>
+
+<p align="center">
+  <a href="https://github.com/hallisonassuncao">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  <strong>STAYCONTROL</strong>
+  <strong>🏨 STAYCONTROL</strong>
   <br>
   <em>Hospitality, managed beautifully.</em>
   <br><br>
   Desenvolvido por Hallison Assunção.
+  <br>
+  Copyright © 2026 Hallison Assunção.
 </p>
