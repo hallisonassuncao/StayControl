@@ -221,26 +221,13 @@ Adicione capturas de tela reais para apresentar as principais funcionalidades da
 
 ## 👨‍💻 Desenvolvedor
 
-<br>
-
-<h2 align="center">Hallison Assunção</h2>
-<p align="center"><strong>Desenvolvimento Full Stack | Tecnologia da Informação</strong></p>
-<p align="center">
-  <a href="https://github.com/hallisonassuncao">
-    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub de Hallison Assunção">
-  </a>
-</p>
-
-<br>
+<h3 align="center">Hallison Assunção</h3>
+<p align="center">Desenvolvedor Full Stack | Python | Django | JavaScript</p>
+<p align="center"><a href="https://github.com/hallisonassuncao"><img src="https://img.shields.io/badge/GITHUB-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"></a></p>
 
 ---
 
-<h2 align="center">🏨 STAYCONTROL</h2>
+<h3 align="center">🏨 STAYCONTROL</h3>
 <p align="center"><strong>Sua gestão hoteleira sob controle.</strong></p>
-<p align="center">Copyright © 2026 Hallison Assunção</p>
-
-<br>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:087F98,45:1646A8,100:101A3B&amp;height=120&amp;section=footer" width="100%" alt="Rodapé azul ondulado STAYCONTROL">
-</p>
+<p align="center"><small>Copyright © 2026 Hallison Assunção</small></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:087F98,45:1646A8,100:101A3B&amp;height=65&amp;section=footer" width="100%" alt="Rodapé azul ondulado STAYCONTROL"></p>
