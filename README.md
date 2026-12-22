@@ -1,23 +1,17 @@
-# 🏨 STAYCONTROL
+<h1 align="center">🏨 STAYCONTROL</h1>
+<h3 align="center">Plataforma Inteligente de Gestão Hoteleira</h3>
 
-### Plataforma Inteligente de Gestão Hoteleira
+<p align="center"><strong>Hospitality Management System</strong></p>
+<p align="center">Gestão inteligente de reservas, hóspedes, acomodações, serviços e operações hoteleiras em uma única plataforma.</p>
 
-\<p align="center">
-&#x20; \<strong>Hospitality Management System\</strong>
-\</p>
-
-\<p align="center">
-&#x20; Gestão inteligente de reservas, hóspedes, acomodações, serviços e operações hoteleiras em uma única plataforma.
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">
-&#x20; \<img src="[https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)" alt="Django">
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5">
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3">
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript">
-&#x20; \<img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" alt="SQLite">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Django">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
+</p>
 
 ---
 
@@ -81,15 +75,15 @@ Desenvolvido com Python e Django, o sistema busca proporcionar maior organizaç�
 
 ## 🖥️ Tecnologias utilizadas
 
-| Tecnologia | Aplicação                    |
-| ---------- | ---------------------------- |
-| Python     | Linguagem principal          |
-| Django     | Framework backend            |
-| HTML5      | Estrutura das páginas        |
-| CSS3       | Estilização e responsividade |
-| JavaScript | Interatividade da interface  |
-| Lucide     | Biblioteca de ícones         |
-| SQLite     | Banco de dados               |
+| Tecnologia | Aplicação |
+|------------|-----------|
+| Python | Linguagem principal |
+| Django | Framework backend |
+| HTML5 | Estrutura das páginas |
+| CSS3 | Estilização e responsividade |
+| JavaScript | Interatividade da interface |
+| Lucide | Biblioteca de ícones |
+| SQLite | Banco de dados |
 
 ---
 
@@ -111,17 +105,14 @@ Essa organização facilita a manutenção, evolução e escalabilidade do proje
 
 ```text
 STAYCONTROL/
-│
 ├── manage.py
 ├── requirements.txt
 ├── db.sqlite3
-│
 ├── config/
 │   ├── settings.py
 │   ├── urls.py
 │   ├── asgi.py
 │   └── wsgi.py
-│
 ├── hotel/
 │   ├── migrations/
 │   ├── templates/
@@ -130,7 +121,6 @@ STAYCONTROL/
 │   ├── views.py
 │   ├── urls.py
 │   └── admin.py
-│
 └── README.md
 ```
 
@@ -158,7 +148,7 @@ cd STAYCONTROL
 python -m venv .venv
 ```
 
-### 4. Ative o ambiente virtual
+### 4. Ative o ambiente virtual (PowerShell)
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
@@ -201,9 +191,9 @@ python manage.py runserver
 
 Após iniciar o servidor, acesse:
 
-| Ambiente             | Endereço                                                     |
-| -------------------- | ------------------------------------------------------------ |
-| Sistema STAYCONTROL  | [http://127.0.0.1:8000/](http://127.0.0.1:8000/)             |
+| Ambiente | Endereço |
+|----------|----------|
+| Sistema STAYCONTROL | [http://127.0.0.1:8000/](http://127.0.0.1:8000/) |
 | Administração Django | [http://127.0.0.1:8000/admin/](http://127.0.0.1:8000/admin/) |
 
 ---
@@ -214,14 +204,14 @@ O STAYCONTROL possui uma interface administrativa desenvolvida para facilitar a 
 
 Adicione capturas de tela reais para apresentar as principais funcionalidades da plataforma.
 
-| Tela                  | Descrição                         |
-| --------------------- | --------------------------------- |
-| Dashboard             | Visão geral da operação hoteleira |
-| Reservas              | Gerenciamento de hospedagens      |
-| Mapa de quartos       | Visualização das acomodações      |
-| Hóspedes              | Cadastro e consulta de hóspedes   |
+| Tela | Descrição |
+|------|-----------|
+| Dashboard | Visão geral da operação hoteleira |
+| Reservas | Gerenciamento de hospedagens |
+| Mapa de quartos | Visualização das acomodações |
+| Hóspedes | Cadastro e consulta de hóspedes |
 | Gestão administrativa | Categorias, serviços e pagamentos |
-| Menu do usuário       | Perfil e encerramento de sessão   |
+| Menu do usuário | Perfil e encerramento de sessão |
 
 ---
 
@@ -251,42 +241,26 @@ Adicione capturas de tela reais para apresentar as principais funcionalidades da
 
 ## 🤖 Desenvolvedor
 
-\<p align="center">
-&#x20; \<strong>Hallison Assunção\</strong>
-\</p>
+<p align="center"><strong>Hallison Assunção</strong></p>
+<p align="center"><strong>Desenvolvimento Full Stack | Tecnologia da Informação</strong></p>
+<p align="center">
+  <a href="https://github.com/hallisonassuncao">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<strong>Desenvolvimento Full Stack | Tecnologia da Informação\</strong>
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/hallisonassuncao](https://github.com/hallisonassuncao)">
-&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
-&#x20; \</a>
-\</p>
-
-\<br>
+<br>
 
 ---
 
-\<p align="center">   \<h2 align="center">🏨 STAYCONTROL\</h2> \</p>
+<h2 align="center">🏨 STAYCONTROL</h2>
+<p align="center"><strong>Sua gestão hoteleira sob controle.</strong></p>
+<p align="center"><em>Hospitality, managed beautifully.</em></p>
 
-\<p align="center">   \<strong>Sua gestão hoteleira sob controle.\</strong> \</p>
+<br>
 
-\<p align="center">
-&#x20; \<em>Hospitality, managed beautifully.\</em>
-\</p>
-
-\<br>
-
-\<p align="center">
-&#x20; Copyright © 2026 Hallison Assunção.
-\</p>
-
-\<p align="center">
-&#x20; Desenvolvido por Hallison Assunção.
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:087F98,45:1646A8,100:101A3B&height=75&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:087F98,45:1646A8,100:101A3B\&height=75\&section=footer)" width="100%" alt="Rodapé azul STAYCONTROL">
-\</p>
+<p align="center">Copyright © 2026 Hallison Assunção.</p>
+<p align="center">Desenvolvido por Hallison Assunção.</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:087F98,45:1646A8,100:101A3B&amp;height=75&amp;section=footer" width="100%" alt="Rodapé azul STAYCONTROL">
+</p>
