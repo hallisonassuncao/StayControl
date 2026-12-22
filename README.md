@@ -239,24 +239,32 @@ Adicione capturas de tela reais para apresentar as principais funcionalidades da
 
 ---
 
-<h2 align="center">🤖 Desenvolvedor</h2>
+## 👨‍💻 Desenvolvedor
 
-<p align="center">
-  <strong>Hallison Assunção</strong><br>
-  Desenvolvimento Full Stack | Tecnologia da Informação
-</p>
+<br>
+
+<h2 align="center">Hallison Assunção</h2>
+
+<p align="center"><strong>Desenvolvimento Full Stack | Tecnologia da Informação</strong></p>
 
 <p align="center">
   <a href="https://github.com/hallisonassuncao">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub de Hallison Assunção">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
   </a>
 </p>
 
 <br>
 
+---
+
+<h2 align="center">🏨 STAYCONTROL</h2>
+
 <p align="center"><strong>Sua gestão hoteleira sob controle.</strong></p>
-<p align="center"><small>© 2026 Hallison Assunção.</small></p>
+
+<p align="center">Copyright © 2026 Hallison Assunção</p>
+
+<br>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:087F98,45:1646A8,100:101A3B&amp;height=75&amp;section=footer" width="100%" alt="Faixa azul em degradê do STAYCONTROL">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:087F98,45:1646A8,100:101A3B&amp;height=120&amp;section=footer" width="100%" alt="Rodapé azul ondulado STAYCONTROL">
 </p>
