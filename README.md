@@ -1,16 +1,14 @@
 <h1 align="center">🏨 STAYCONTROL</h1>
 <h3 align="center">Plataforma Inteligente de Gestão Hoteleira</h3>
-
 <p align="center"><strong>Hospitality Management System</strong></p>
 <p align="center">Gestão inteligente de reservas, hóspedes, acomodações, serviços e operações hoteleiras em uma única plataforma.</p>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Django">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Django">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
 </p>
 
 ---
@@ -26,44 +24,37 @@ Desenvolvido com Python e Django, o sistema busca proporcionar maior organizaç�
 ## ✨ Funcionalidades
 
 ### 📊 Dashboard
-
 - Painel centralizado de acompanhamento operacional.
 - Visualização das principais informações do sistema.
 - Organização dos dados para facilitar a gestão diária.
 
 ### 📅 Gestão de reservas
-
 - Cadastro e gerenciamento de reservas.
 - Organização das informações de hospedagem.
 - Acompanhamento das operações de reservas.
 
 ### 🛏️ Gestão de quartos
-
 - Cadastro e administração de acomodações.
 - Organização dos quartos por categorias.
 - Mapa visual de quartos para acompanhamento operacional.
 
 ### 👥 Gestão de hóspedes
-
 - Cadastro e gerenciamento de hóspedes.
 - Centralização das informações cadastrais.
 - Consulta e organização dos registros.
 
 ### 🧩 Gestão administrativa
-
 - Gerenciamento de categorias.
 - Cadastro e organização de serviços.
 - Controle e acompanhamento de pagamentos.
 
 ### 🔐 Segurança e autenticação
-
 - Autenticação de usuários.
 - Controle de acesso às áreas administrativas.
 - Encerramento seguro da sessão.
 - Proteção de formulários com CSRF.
 
 ### 🎨 Interface e experiência do usuário
-
 - Layout administrativo moderno.
 - Menu lateral de navegação.
 - Menu suspenso de usuário.
@@ -76,7 +67,7 @@ Desenvolvido com Python e Django, o sistema busca proporcionar maior organizaç�
 ## 🖥️ Tecnologias utilizadas
 
 | Tecnologia | Aplicação |
-|------------|-----------|
+|---|---|
 | Python | Linguagem principal |
 | Django | Framework backend |
 | HTML5 | Estrutura das páginas |
@@ -131,56 +122,47 @@ STAYCONTROL/
 ## ⚙️ Instalação e execução
 
 ### 1. Clone o repositório
-
 ```powershell
-git clone https://github.com/hallisonassuncao/STAYCONTROL.git
+git clone https://github.com/hallisonassuncao/StayControl.git
 ```
 
 ### 2. Acesse a pasta do projeto
-
 ```powershell
-cd STAYCONTROL
+cd StayControl
 ```
 
 ### 3. Crie o ambiente virtual
-
 ```powershell
 python -m venv .venv
 ```
 
 ### 4. Ative o ambiente virtual (PowerShell)
-
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
 ### 5. Instale as dependências
-
 ```powershell
 pip install -r requirements.txt
 ```
 
 ### 6. Execute as migrações
-
 ```powershell
 python manage.py migrate
 ```
 
 Caso existam alterações nos modelos ainda não migradas:
-
 ```powershell
 python manage.py makemigrations
 python manage.py migrate
 ```
 
 ### 7. Crie um usuário administrador
-
 ```powershell
 python manage.py createsuperuser
 ```
 
 ### 8. Inicie o servidor
-
 ```powershell
 python manage.py runserver
 ```
@@ -189,10 +171,8 @@ python manage.py runserver
 
 ## 🌐 Acesso à aplicação
 
-Após iniciar o servidor, acesse:
-
 | Ambiente | Endereço |
-|----------|----------|
+|---|---|
 | Sistema STAYCONTROL | [http://127.0.0.1:8000/](http://127.0.0.1:8000/) |
 | Administração Django | [http://127.0.0.1:8000/admin/](http://127.0.0.1:8000/admin/) |
 
@@ -205,7 +185,7 @@ O STAYCONTROL possui uma interface administrativa desenvolvida para facilitar a 
 Adicione capturas de tela reais para apresentar as principais funcionalidades da plataforma.
 
 | Tela | Descrição |
-|------|-----------|
+|---|---|
 | Dashboard | Visão geral da operação hoteleira |
 | Reservas | Gerenciamento de hospedagens |
 | Mapa de quartos | Visualização das acomodações |
@@ -241,15 +221,26 @@ Adicione capturas de tela reais para apresentar as principais funcionalidades da
 
 ## 👨‍💻 Desenvolvedor
 
-**Hallison Assunção**
+<br>
 
-Desenvolvedor Full Stack | Python | Django | JavaScript | Desenvolvimento Web
+<h2 align="center">Hallison Assunção</h2>
+<p align="center"><strong>Desenvolvimento Full Stack | Tecnologia da Informação</strong></p>
+<p align="center">
+  <a href="https://github.com/hallisonassuncao">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub de Hallison Assunção">
+  </a>
+</p>
 
-**GitHub:** [@hallisonassuncao](https://github.com/hallisonassuncao)
+<br>
 
 ---
 
+<h2 align="center">🏨 STAYCONTROL</h2>
+<p align="center"><strong>Sua gestão hoteleira sob controle.</strong></p>
+<p align="center">Copyright © 2026 Hallison Assunção</p>
+
+<br>
+
 <p align="center">
-  Desenvolvido por <strong>Hallison Assunção</strong> 🚀<br>
-  <strong>STAYCONTROL</strong> — Tecnologia, organização e inteligência a serviço da gestão hoteleira.
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:087F98,45:1646A8,100:101A3B&amp;height=120&amp;section=footer" width="100%" alt="Rodapé azul ondulado STAYCONTROL">
 </p>
