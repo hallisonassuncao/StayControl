@@ -1,7 +1,7 @@
 <h1 align="center">🏨 STAYCONTROL</h1>
 <h3 align="center">Plataforma Inteligente de Gestão Hoteleira</h3>
 <p align="center"><strong>Hospitality Management System</strong></p>
-<p align="center">Gestão inteligente de reservas, hóspedes, acomodações, serviços e operações hoteleiras em uma única plataforma.</p>
+<p align="center">Gestão de reservas, hóspedes, acomodações, serviços e operações hoteleiras em uma única plataforma.</p>
 <p align="center">
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Django">
@@ -15,11 +15,7 @@
 
 ## 📌 Sobre o projeto
 
-O **STAYCONTROL** é uma aplicação web Full Stack desenvolvida para centralizar, organizar e simplificar a administração de estabelecimentos hoteleiros.
-
-A plataforma reúne funcionalidades administrativas e operacionais em um ambiente moderno, intuitivo e responsivo, permitindo o gerenciamento de reservas, hóspedes, acomodações, categorias, serviços e pagamentos.
-
-Desenvolvido com Python e Django, o sistema busca proporcionar maior organização dos processos, centralização das informações e eficiência na gestão hoteleira.
+O **STAYCONTROL** é uma aplicação web Full Stack desenvolvida com Python e Django para centralizar e simplificar a administração de estabelecimentos hoteleiros. Reúne funcionalidades de reservas, hóspedes, quartos, categorias, serviços e pagamentos em uma interface administrativa responsiva.
 
 ## ✨ Funcionalidades
 
@@ -72,25 +68,19 @@ Desenvolvido com Python e Django, o sistema busca proporcionar maior organizaç�
 | Django | Framework backend |
 | HTML5 | Estrutura das páginas |
 | CSS3 | Estilização e responsividade |
-| JavaScript | Interatividade da interface |
-| Lucide | Biblioteca de ícones |
+| JavaScript | Interatividade |
+| Lucide | Ícones |
 | SQLite | Banco de dados |
-
----
 
 ## 🏗️ Arquitetura
 
-O STAYCONTROL utiliza a arquitetura **MVT (Model-View-Template)** do Django, organizando a aplicação em camadas responsáveis pelo gerenciamento dos dados, processamento das requisições e apresentação das interfaces.
+O projeto utiliza a arquitetura **MVT (Model-View-Template)** do Django:
 
-- **Models:** definição e gerenciamento dos dados.
-- **Views:** processamento das requisições e regras de negócio.
-- **Templates:** apresentação das interfaces.
-- **Static:** arquivos CSS, JavaScript e recursos visuais.
-- **Migrations:** gerenciamento da evolução do banco de dados.
-
-Essa organização facilita a manutenção, evolução e escalabilidade do projeto.
-
----
+- **Models:** estruturas de dados.
+- **Views:** requisições e regras de negócio.
+- **Templates:** apresentação das páginas.
+- **Static:** CSS, JavaScript e recursos visuais.
+- **Migrations:** evolução do banco de dados.
 
 ## 📂 Estrutura do projeto
 
@@ -99,77 +89,86 @@ STAYCONTROL/
 ├── manage.py
 ├── requirements.txt
 ├── db.sqlite3
-├── config/
+├── staycontrol/
 │   ├── settings.py
 │   ├── urls.py
-│   ├── asgi.py
 │   └── wsgi.py
 ├── hotel/
-│   ├── migrations/
-│   ├── templates/
-│   ├── static/
-│   ├── models.py
-│   ├── views.py
-│   ├── urls.py
-│   └── admin.py
+├── templates/
+│   ├── base.html
+│   └── hotel/
+│       ├── dashboard.html
+│       ├── form.html
+│       ├── list.html
+│       └── room_board.html
+├── static/
+│   └── css/
+│       └── app.css
 └── README.md
 ```
 
-> Estrutura ilustrativa. Ajuste os diretórios e arquivos conforme a organização real do repositório.
+> Estrutura ilustrativa baseada na organização apresentada. Alguns arquivos e diretórios podem variar.
 
 ---
 
 ## ⚙️ Instalação e execução
 
 ### 1. Clone o repositório
+
 ```powershell
 git clone https://github.com/hallisonassuncao/StayControl.git
 ```
 
 ### 2. Acesse a pasta do projeto
+
 ```powershell
 cd StayControl
 ```
 
 ### 3. Crie o ambiente virtual
+
 ```powershell
 python -m venv .venv
 ```
 
 ### 4. Ative o ambiente virtual (PowerShell)
+
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
 ### 5. Instale as dependências
+
 ```powershell
 pip install -r requirements.txt
 ```
 
 ### 6. Execute as migrações
+
 ```powershell
 python manage.py migrate
 ```
 
 Caso existam alterações nos modelos ainda não migradas:
+
 ```powershell
 python manage.py makemigrations
 python manage.py migrate
 ```
 
 ### 7. Crie um usuário administrador
+
 ```powershell
 python manage.py createsuperuser
 ```
 
 ### 8. Inicie o servidor
+
 ```powershell
 python manage.py runserver
 ```
 
----
-
-## 🌐 Acesso à aplicação
+### 🌐 Acesso à aplicação
 
 | Ambiente | Endereço |
 |---|---|
@@ -180,32 +179,48 @@ python manage.py runserver
 
 ## 📸 Demonstração do sistema
 
-O STAYCONTROL possui uma interface administrativa desenvolvida para facilitar a navegação e o gerenciamento das operações hoteleiras.
+As capturas abaixo apresentam telas reais da interface do STAYCONTROL. Os registros e indicadores exibidos correspondem ao ambiente demonstrado nas imagens.
 
-Adicione capturas de tela reais para apresentar as principais funcionalidades da plataforma.
+### 🔐 Tela de acesso
 
-| Tela | Descrição |
-|---|---|
-| Dashboard | Visão geral da operação hoteleira |
-| Reservas | Gerenciamento de hospedagens |
-| Mapa de quartos | Visualização das acomodações |
-| Hóspedes | Cadastro e consulta de hóspedes |
-| Gestão administrativa | Categorias, serviços e pagamentos |
-| Menu do usuário | Perfil e encerramento de sessão |
+Interface de autenticação com identidade visual em azul-marinho e dourado, campos de usuário e senha e acesso ao cadastro de novas contas. O painel institucional destaca a proposta de gestão inteligente e hospitalidade.
+
+![Tela de login do STAYCONTROL com painel institucional e formulário de acesso](docs/images/login.png)
+
+### 📊 Dashboard
+
+Painel inicial com visão resumida da operação: total de quartos, unidades disponíveis, hóspedes cadastrados, receita recebida, taxa de ocupação e movimentações previstas. Os números da captura são ilustrativos do estado do sistema naquele momento.
+
+![Dashboard do STAYCONTROL com indicadores operacionais e ocupação](docs/images/dashboard.png)
+
+### 📅 Reservas
+
+Listagem de reservas com campo de busca, identificação do hóspede, quarto vinculado, período de hospedagem e ações para editar ou excluir registros. A captura apresenta uma reserva de Leticia Camila no quarto 101.
+
+![Tela de reservas do STAYCONTROL com listagem e ações de gerenciamento](docs/images/reservas.png)
+
+### 🛏️ Mapa de quartos
+
+Visualização das acomodações em cartões, com número, categoria, andar, capacidade e situação do quarto. A imagem mostra o quarto 101, categoria Standard, marcado como disponível.
+
+![Mapa de quartos do STAYCONTROL mostrando o quarto 101 disponível](docs/images/mapa-quartos.png)
+
+### 💳 Pagamentos
+
+Tela de consulta e gerenciamento dos pagamentos, com busca, detalhes do registro, situação do pagamento e ações de edição ou exclusão. A captura mostra um registro associado a Leticia Camila, no valor de R$ 1.080,00, marcado como pago.
+
+![Tela de pagamentos do STAYCONTROL com registro e status pago](docs/images/pagamentos.png)
+
+> Para que as imagens apareçam no GitHub, mantenha a pasta `docs/images/` junto do `README.md` no repositório.
 
 ---
 
 ## 🎯 Objetivos do projeto
 
-- Aplicar conhecimentos de desenvolvimento Full Stack.
-- Desenvolver uma aplicação web utilizando Python e Django.
-- Implementar operações de gerenciamento de dados.
-- Trabalhar com autenticação e controle de acesso.
-- Desenvolver interfaces administrativas modernas.
+- Aplicar conhecimentos de desenvolvimento Full Stack com Python e Django.
+- Implementar gerenciamento de dados, autenticação e controle de acesso.
 - Integrar frontend e backend em uma solução organizada.
-- Aplicar boas práticas de desenvolvimento de software.
-
----
+- Desenvolver interfaces administrativas com foco em usabilidade.
 
 ## 🚀 Possíveis evoluções
 

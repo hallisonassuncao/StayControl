@@ -1,1 +1,63 @@
-{% load static %}<!doctype html><html lang="pt-br"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Acesso | STAYCONTROL</title><link rel="stylesheet" href="{% static 'css/app.css' %}"></head><body class="auth"><section class="auth-box"><div class="auth-brand">✦ <span>STAYCONTROL</span></div><div class="kicker">BEM-VINDO DE VOLTA</div><h1>Uma estadia<br>perfeita começa aqui.</h1><p>Acesse o ambiente de gestão do seu hotel.</p><form method="post">{% csrf_token %}{{ form.as_p }}<button class="btn gold wide">Acessar plataforma <span>→</span></button></form><a href="{% url 'signup' %}" class="auth-link">Primeiro acesso? Criar conta</a></section><aside class="auth-art"><div class="art-label">THE ART OF HOSPITALITY</div><div class="art-quote">Every stay<br>tells a story.</div><div class="art-bottom">STAYCONTROL · HOTEL MANAGEMENT</div></aside></body></html>
+{% load static %}
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Acesso | STAYCONTROL</title>
+
+    <link rel="stylesheet" href="{% static 'css/app.css' %}">
+</head>
+
+<body class="auth">
+
+    <!-- PAINEL INSTITUCIONAL: LADO ESQUERDO -->
+<aside class="auth-art">
+
+    <div class="art-label">
+        EXCELÊNCIA EM HOSPITALIDADE
+    </div>
+
+    <div class="art-quote">
+        Gestão inteligente.<br>
+        Hospitalidade excepcional.
+    </div>
+
+    <div class="art-bottom">
+        STAYCONTROL · TECNOLOGIA PARA HOTELARIA
+    </div>
+
+</aside>
+    <!-- FORMULÁRIO DE LOGIN: LADO DIREITO -->
+    <section class="auth-box">
+
+    <div class="auth-brand">
+        ✦ <span>STAYCONTROL</span>
+    </div>
+
+    <h1 class="auth-welcome">
+    Bem-vindo de volta
+</h1>
+
+
+    <p>
+        Acesse sua plataforma de gestão hoteleira.
+    </p>
+
+    <form method="post">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit" class="btn gold wide">
+            Entrar na plataforma <span>→</span>
+        </button>
+    </form>
+
+    <a href="{% url 'signup' %}" class="auth-link">
+        Primeiro acesso? Criar conta
+    </a>
+
+</section>
