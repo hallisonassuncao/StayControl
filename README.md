@@ -208,9 +208,6 @@ Desenvolvedor Full Stack | Python | Django | JavaScript
 
 - GitHub: [@hallisonassuncao](https://github.com/hallisonassuncao)
 
-## 📄 Licença
-
-
 ---
 
 <p align="center">
